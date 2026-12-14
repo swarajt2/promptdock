@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>PromptDock</title>
+  <style>
+    body {
+      margin: 0;
+      width: 340px;
+      background: #0f1219;
+      color: #eceff4;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 13px;
+    }
+    .head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 14px;
+      background: #151924;
+      border-bottom: 1px solid #252d40;
+    }
+    .brand { font-weight: 700; font-size: 15px; display: flex; align-items: center; gap: 7px; }
+    .badge { font-size: 10.5px; padding: 2px 7px; border-radius: 999px; background: #232a3b; color: #9aa4b8; }
+    .badge.pro { background: rgba(74, 222, 128, 0.16); color: #4ade80; }
+    .wrap { padding: 12px 14px; display: flex; flex-direction: column; gap: 10px; }
+    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+    .stat { background: #151924; border: 1px solid #252d40; border-radius: 8px; padding: 8px; text-align: center; }
+    .stat .n { font-size: 17px; font-weight: 700; color: #fff; }
+    .stat .l { font-size: 11px; color: #9aa4b8; }
+    .card { background: #151924; border: 1px solid #252d40; border-radius: 10px; padding: 10px; display: flex; flex-direction: column; gap: 7px; }
+    input {
+      width: 100%;
+      box-sizing: border-box;
+      background: #090b10;
+      color: #eceff4;
+      border: 1px solid #2b3245;
+      border-radius: 8px;
+      padding: 7px 9px;
+      font-size: 12.5px;
+    }
+    button, a.btn {
+      display: inline-block;
+      text-align: center;
+      text-decoration: none;
+      background: #202636;
+      color: #eceff4;
+      border: 1px solid #303952;
+      border-radius: 8px;
+      padding: 7px 10px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button.primary, a.btn.primary { background: #2563eb; border-color: #60a5fa; color: #fff; }
+    .row { display: flex; gap: 6px; }
+    .msg { font-size: 12px; min-height: 16px; color: #4ade80; }
+    .msg.err { color: #f87171; }
+    .links { display: flex; gap: 6px; flex-wrap: wrap; }
+    .links a { flex: 1; font-size: 11.5px; padding: 5px 6px; }
+  </style>
+</head>
+<body>
+  <div class="head">
+    <div class="brand">&gt;_ PromptDock <span class="badge" id="plan-badge">FREE</span></div>
+    <span style="color:#9aa4b8;font-size:11px;">Alt+P in chat</span>
+  </div>
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><div class="n" id="st-prompts">0</div><div class="l">Prompts</div></div>
+      <div class="stat"><div class="n" id="st-chats">0</div><div class="l">Chats</div></div>
+      <div class="stat"><div class="n" id="st-folders">0</div><div class="l">Folders</div></div>
+    </div>
+
+    <div class="card">
+      <div style="font-weight:600;">Quick Launch AI</div>
+      <div class="links">
+        <a class="btn" href="https://chatgpt.com" target="_blank">ChatGPT</a>
+        <a class="btn" href="https://claude.ai" target="_blank">Claude</a>
+        <a class="btn" href="https://gemini.google.com" target="_blank">Gemini</a>
+        <a class="btn" href="https://www.perplexity.ai" target="_blank">Perplexity</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div style="font-weight:600;">Pro License Key (Offline Verified)</div>
+      <input id="lic-input" type="text" placeholder="PD1.xxxxx.yyyyy" />
+      <div class="row">
+        <button id="lic-save" class="primary" style="flex:1;">Activate Key</button>
+        <a id="upgrade-link" class="btn" href="https://swarajt2.github.io/promptdock/#pricing" target="_blank">Get Pro</a>
+      </div>
+      <div class="msg" id="lic-msg"></div>
+    </div>
+
+    <div style="font-size:11px;color:#9aa4b8;text-align:center;">
+      100% local storage · Zero data leaves your browser
+    </div>
+  </div>
+  <script src="lib/shared.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
