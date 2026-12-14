@@ -520,13 +520,13 @@
 
   async function init() {
     store = await S.loadStore();
-    license = await S.verifyLicenseKey(store.licenseKey);
+    license = await S.resolveLicenseStatus(store);
     renderDrawer();
     if (chrome.storage?.onChanged) {
       chrome.storage.onChanged.addListener(async (changes) => {
         if (changes.pd_data?.newValue) {
           store = changes.pd_data.newValue;
-          license = await S.verifyLicenseKey(store.licenseKey);
+          license = await S.resolveLicenseStatus(store);
           renderDrawer();
         }
       });
