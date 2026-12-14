@@ -23,8 +23,8 @@
       <li><strong>storage</strong>: Used solely to persist your folders, prompts, and license key locally on your device.</li>
       <li><strong>Site access (ChatGPT, Claude, Gemini, Perplexity)</strong>: Used solely to render the PromptDock sidebar, inject your selected prompt templates, and export your conversation locally when you click Export.</li>
     </ul>
-    <h2>3. Offline License Verification</h2>
-    <p>Pro license keys are verified cryptographically offline using an embedded ECDSA P-256 public key. No phone-home requests or tracking beacons are sent from the extension.</p>
+    <h2>3. License Verification</h2>
+    <p>When you optionally activate a Pro license key in the extension popup, the key is verified via Dodo Payments' public license activation endpoint (<code>live.dodopayments.com</code>) or offline ECDSA verification and cached locally. No chat contents, browsing history, or telemetry are ever sent.</p>
     <h2>4. Contact</h2>
     <p>For questions or support, open an issue at <a href="https://github.com/swarajt2/promptdock/issues">github.com/swarajt2/promptdock</a>.</p>
   </main>
