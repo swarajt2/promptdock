@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PromptDock — Unified Folders, /Slash Prompts &amp; Export for ChatGPT, Claude, Gemini &amp; Perplexity</title>
+  <meta name="description" content="Organize ChatGPT, Claude, Gemini & Perplexity chats into unified folders, trigger reusable /slash prompt templates with variables, and export clean Markdown. 100% local-first privacy." />
+  <style>
+    :root { --bg:#0b0e14; --surface:#131823; --border:#242d42; --text:#eef2f8; --muted:#9aa6be; --accent:#60a5fa; --grad:linear-gradient(135deg,#2563eb,#7c3aed); --ok:#4ade80; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; line-height:1.6; }
+    .container { max-width:960px; margin:0 auto; padding:24px 20px; }
+    nav { display:flex; justify-content:space-between; align-items:center; padding:8px 0 36px; }
+    .logo { font-weight:800; font-size:20px; display:flex; align-items:center; gap:10px; }
+    .logo-mark { background:var(--grad); padding:4px 9px; border-radius:9px; font-family:ui-monospace,monospace; font-size:15px; }
+    nav a { color:var(--muted); text-decoration:none; margin-left:18px; font-size:14px; font-weight:500; }
+    nav a:hover { color:#fff; }
+    .hero { text-align:center; padding:28px 0 48px; }
+    .pill { display:inline-block; background:rgba(96,165,250,.12); border:1px solid rgba(96,165,250,.35); color:var(--accent); padding:4px 12px; border-radius:999px; font-size:13px; font-weight:600; margin-bottom:16px; }
+    h1 { font-size:clamp(30px,5vw,48px); line-height:1.15; margin:0 0 16px; letter-spacing:-0.02em; }
+    .sub { max-width:640px; margin:0 auto 28px; color:var(--muted); font-size:17px; }
+    .cta-row { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+    .btn { display:inline-block; padding:12px 22px; border-radius:10px; font-weight:700; text-decoration:none; font-size:15px; border:1px solid var(--border); color:#fff; background:var(--surface); }
+    .btn.primary { background:var(--grad); border-color:rgba(255,255,255,.2); box-shadow:0 8px 26px rgba(37,99,235,.35); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; margin:32px 0; }
+    .card { background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:20px; }
+    .card h3 { margin:0 0 8px; font-size:17px; }
+    .card p { margin:0; color:var(--muted); font-size:14px; }
+    .pricing { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px; margin:24px 0 48px; }
+    .price-card { background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:24px; display:flex; flex-direction:column; gap:12px; }
+    .price-card.featured { border-color:#60a5fa; box-shadow:0 0 0 1px rgba(96,165,250,.35); }
+    .price { font-size:34px; font-weight:800; }
+    .price span { font-size:14px; font-weight:500; color:var(--muted); }
+    ul.feats { list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:8px; font-size:14px; color:var(--muted); }
+    ul.feats li::before { content:"✓ "; color:var(--ok); font-weight:700; }
+    footer { border-top:1px solid var(--border); padding:24px 0; color:var(--muted); font-size:13px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; }
+    footer a { color:var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <div class="logo"><span class="logo-mark">&gt;_</span>PromptDock</div>
+      <div>
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="https://github.com/swarajt2/promptdock">GitHub</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="pill">Works on ChatGPT · Claude · Gemini · Perplexity</div>
+      <h1>One Local-First Vault for All Your AI Chats &amp; Prompts</h1>
+      <p class="sub">Stop hunting through 4 different AI sidebars. Organize threads into unified folders, type <code>/slash</code> prompt templates with dynamic <code>{{variables}}</code>, and export clean Markdown — with zero cloud tracking.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="https://github.com/swarajt2/promptdock/releases">Install Extension (Free)</a>
+        <a class="btn" href="#pricing">View Pro Plans</a>
+      </div>
+    </section>
+
+    <section id="features" class="grid">
+      <div class="card">
+        <h3>Unified Cross-AI Folders</h3>
+        <p>Bookmark conversations from ChatGPT, Claude, Gemini, and Perplexity into one organized folder hierarchy accessible via <code>Alt+P</code>.</p>
+      </div>
+      <div class="card">
+        <h3>/Slash Templates + Variables</h3>
+        <p>Type <code>/review</code> or <code>/tldr</code> inside any AI chat box. Fill <code>{{variables}}</code> in a quick popup and inject clean prompts in one second.</p>
+      </div>
+      <div class="card">
+        <h3>1-Click Markdown &amp; JSON Export</h3>
+        <p>Extract full conversations cleanly into Markdown or JSON without copy-paste formatting mess.</p>
+      </div>
+      <div class="card">
+        <h3>100% Local-First Privacy</h3>
+        <p>Stored exclusively in your browser's local storage. No analytics, no telemetry, no server ever sees your conversations. Even Pro licenses verify cryptographically offline.</p>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2 style="text-align:center;margin-bottom:8px;">Simple, Honest Pricing</h2>
+      <p style="text-align:center;color:var(--muted);margin-top:0;">Start free forever. Upgrade once for unlimited power across every browser.</p>
+      <div class="pricing">
+        <div class="price-card">
+          <div style="font-weight:700;color:var(--muted);">FREE</div>
+          <div class="price">$0 <span>forever</span></div>
+          <ul class="feats">
+            <li>ChatGPT, Claude, Gemini &amp; Perplexity</li>
+            <li>Up to 3 folders &amp; 15 saved chats</li>
+            <li>Up to 10 /slash prompt templates</li>
+            <li>Clean Markdown copy &amp; .md download</li>
+          </ul>
+          <a class="btn" href="https://github.com/swarajt2/promptdock/releases" style="margin-top:auto;">Download Free</a>
+        </div>
+
+        <div class="price-card featured">
+          <div style="font-weight:700;color:var(--accent);">PRO LIFETIME (LAUNCH DEAL)</div>
+          <div class="price">$29 <span>one-time</span></div>
+          <ul class="feats">
+            <li>Unlimited folders, saved chats &amp; prompts</li>
+            <li>JSON conversation export</li>
+            <li>Full Vault JSON backup &amp; portable transfer</li>
+            <li>Offline cryptographic license key (zero tracking)</li>
+            <li>All future v1.x updates included</li>
+          </ul>
+          <a class="btn primary" href="https://github.com/swarajt2/promptdock/issues/new?title=PromptDock+Pro+Early+Access" style="margin-top:auto;">Get Pro Key — $29</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>&copy; 2026 PromptDock · Built for power AI users</div>
+      <div><a href="privacy.html">Privacy Policy</a> · <a href="https://github.com/swarajt2/promptdock">Source &amp; Releases</a></div>
+    </footer>
+  </div>
+</body>
+</html>
