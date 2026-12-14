@@ -17,7 +17,9 @@
     y: "6oobv41zGkBZiHrQQT0Yo9qU_7VPM28ZoJTQcEDX0Vw",
   };
 
-  const PRO_CHECKOUT_URL = "https://swarajt2.github.io/promptdock/#pricing";
+  const DODO_PRODUCT_ID = "pdt_0Nu5OnmykmH63ovHaBwUj";
+  const DODO_API_BASE = "https://live.dodopayments.com";
+  const PRO_CHECKOUT_URL = `https://checkout.dodopayments.com/buy/${DODO_PRODUCT_ID}?quantity=1`;
 
   const DEFAULT_DATA = {
     folders: [
@@ -52,6 +54,7 @@
       },
     ],
     licenseKey: "",
+    dodoActivation: null,
   };
 
   function b64UrlToBytes(str) {
@@ -178,11 +181,72 @@
     });
   }
 
+  async function activateDodoLicense(rawKey, instanceName = "PromptDock Browser") {
+    const key = String(rawKey || "").trim();
+    if (!key) return { valid: false, plan: "free", reason: "empty" };
+    try {
+      const res = await fetch(`${DODO_API_BASE}/licenses/activate`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ license_key: key, name: instanceName }),
+      });
+      const data = await res.json().catch(() => null);
+      if (!res.ok || !data || !data.id) {
+        return {
+          valid: false,
+          plan: "free",
+          reason: data?.message || data?.error || `Activation failed (HTTP ${res.status})`,
+        };
+      }
+      if (data.product?.product_id && data.product.product_id !== DODO_PRODUCT_ID) {
+        return { valid: false, plan: "free", reason: "Key belongs to a different product" };
+      }
+      return {
+        valid: true,
+        plan: "pro-lifetime",
+        provider: "dodo",
+        instanceId: data.id,
+        licenseKeyId: data.license_key_id || null,
+        email: data.customer?.email || null,
+        activatedAt: data.created_at || new Date().toISOString(),
+      };
+    } catch (err) {
+      return { valid: false, plan: "free", reason: `Network error: ${err.message}` };
+    }
+  }
+
+  async function resolveLicenseStatus(storeData) {
+    if (!storeData || !storeData.licenseKey) {
+      return { valid: false, plan: "free", reason: "empty" };
+    }
+    const key = String(storeData.licenseKey).trim();
+    if (key.startsWith("PD1.")) {
+      return verifyLicenseKey(key);
+    }
+    if (
+      storeData.dodoActivation &&
+      storeData.dodoActivation.valid &&
+      storeData.dodoActivation.key === key &&
+      storeData.dodoActivation.instanceId
+    ) {
+      return {
+        valid: true,
+        plan: storeData.dodoActivation.plan || "pro-lifetime",
+        email: storeData.dodoActivation.email || null,
+        provider: "dodo",
+      };
+    }
+    return { valid: false, plan: "free", reason: "not_activated" };
+  }
+
   const api = {
     FREE_LIMITS,
+    DODO_PRODUCT_ID,
     PRO_CHECKOUT_URL,
     DEFAULT_DATA,
     verifyLicenseKey,
+    activateDodoLicense,
+    resolveLicenseStatus,
     extractVariables,
     fillTemplate,
     detectPlatform,
