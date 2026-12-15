@@ -1,0 +1,22 @@
+# PromptDock
+
+> 100% local-first Manifest V3 browser extension for organizing ChatGPT, Claude, Gemini, and Perplexity conversations into unified folders, triggering reusable /slash prompt templates with dynamic {{variables}}, and exporting clean Markdown or JSON.
+
+## Key Links
+- Homepage & Interactive Demo: https://swarajt2.github.io/promptdock/
+- Free 24-Template Prompt Vault (Interactive + JSON Export): https://swarajt2.github.io/promptdock/templates.html
+- GitHub Repository & Releases: https://github.com/swarajt2/promptdock
+- Privacy Policy: https://swarajt2.github.io/promptdock/privacy.html
+- Terms & 14-Day Refund Policy: https://swarajt2.github.io/promptdock/terms.html
+
+## Supported Platforms & Browsers
+- AI Web Apps: ChatGPT (`chatgpt.com`, `chat.openai.com`), Claude (`claude.ai`), Gemini (`gemini.google.com`), Perplexity (`perplexity.ai`).
+- Browsers: Google Chrome, Microsoft Edge, Brave, Arc, Opera, Mozilla Firefox (109+).
+
+## Pricing
+- Free Forever: 3 folders, 15 saved chats, 10 /slash prompt templates, clean Markdown export.
+- Pro Lifetime ($29 one-time, no subscription): Unlimited folders, saved chats, and prompt templates; structured JSON conversation export; full portable Vault JSON backup/import; up to 3 browser activations; 14-day refund policy.
+
+## Privacy Architecture
+- Zero analytics, zero telemetry, zero remote storage of user prompts or AI conversations.
+- All data persists exclusively in browser local storage (`chrome.storage.local`).
