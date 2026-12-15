@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Free AI Prompt Vault — 24 /Slash Templates with {{Variables}} | PromptDock</title>
+  <meta name="description" content="24 free, battle-tested prompt templates with live {{variable}} placeholders for ChatGPT, Claude, Gemini, and Perplexity. Copy in 1 click or download as a PromptDock JSON pack." />
+  <link rel="canonical" href="https://swarajt2.github.io/promptdock/templates.html" />
+  <meta property="og:title" content="24 Free /Slash AI Prompt Templates with {{Variables}} — PromptDock" />
+  <meta property="og:description" content="Interactive prompt library for engineering, writing, research, SQL, and marketing. Fill variables live, copy in 1 click, or import directly into PromptDock." />
+  <meta property="og:image" content="https://swarajt2.github.io/promptdock/og-image.png" />
+  <style>
+    :root { --bg:#0b0e14; --surface:#131823; --surface2:#192133; --border:#242d42; --text:#eef2f8; --muted:#9aa6be; --accent:#60a5fa; --grad:linear-gradient(135deg,#2563eb,#7c3aed); --ok:#4ade80; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; line-height:1.6; }
+    .container { max-width:1060px; margin:0 auto; padding:24px 20px; }
+    nav { display:flex; justify-content:space-between; align-items:center; padding:8px 0 28px; flex-wrap:wrap; gap:12px; }
+    .logo { font-weight:800; font-size:20px; display:flex; align-items:center; gap:10px; color:#fff; text-decoration:none; }
+    .logo-mark { background:var(--grad); padding:4px 9px; border-radius:9px; font-family:ui-monospace,monospace; font-size:15px; }
+    nav a { color:var(--muted); text-decoration:none; margin-left:16px; font-size:14px; font-weight:500; }
+    nav a:hover { color:#fff; }
+    .header { display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:16px; margin-bottom:24px; }
+    h1 { margin:0 0 8px; font-size:clamp(26px,4vw,38px); line-height:1.15; }
+    .sub { margin:0; color:var(--muted); max-width:640px; }
+    .btn { display:inline-flex; align-items:center; gap:8px; padding:10px 16px; border-radius:10px; font-weight:700; text-decoration:none; font-size:14px; border:1px solid var(--border); color:#fff; background:var(--surface); cursor:pointer; }
+    .btn.primary { background:var(--grad); border-color:rgba(255,255,255,.2); }
+    .toolbar { display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin-bottom:22px; }
+    .search { flex:1; min-width:220px; padding:10px 14px; border-radius:10px; border:1px solid var(--border); background:var(--surface); color:#fff; font-size:14px; }
+    .cat { padding:8px 14px; border-radius:999px; border:1px solid var(--border); background:var(--surface); color:var(--muted); font-size:13px; font-weight:600; cursor:pointer; }
+    .cat.active { background:rgba(37,99,235,.22); border-color:var(--accent); color:#fff; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(310px,1fr)); gap:16px; }
+    .card { background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:18px; display:flex; flex-direction:column; gap:10px; }
+    .card-top { display:flex; justify-content:space-between; align-items:center; gap:8px; }
+    .cmd { font-family:ui-monospace,monospace; font-size:13px; font-weight:700; color:var(--accent); background:rgba(96,165,250,.12); padding:3px 9px; border-radius:7px; }
+    .tag { font-size:11px; color:var(--muted); border:1px solid var(--border); padding:2px 8px; border-radius:999px; }
+    .card h3 { margin:0; font-size:16px; }
+    .body-pre { background:#0c111c; border:1px solid var(--border); border-radius:10px; padding:12px; font-family:ui-monospace,monospace; font-size:12px; color:#cbd5e1; white-space:pre-wrap; max-height:140px; overflow:auto; }
+    .card-actions { display:flex; gap:8px; margin-top:auto; }
+    .card-actions button { flex:1; padding:8px 10px; border-radius:8px; border:1px solid var(--border); background:var(--surface2); color:#fff; font-size:13px; font-weight:600; cursor:pointer; }
+    .card-actions button.use { background:rgba(37,99,235,.25); border-color:var(--accent); }
+    .modal-bg { position:fixed; inset:0; background:rgba(0,0,0,.72); display:none; align-items:center; justify-content:center; padding:20px; z-index:50; }
+    .modal-bg.open { display:flex; }
+    .modal { width:100%; max-width:640px; background:var(--surface); border:1px solid var(--accent); border-radius:16px; padding:22px; max-height:90vh; overflow:auto; }
+    .field { margin-bottom:10px; }
+    .field label { display:block; font-size:12px; font-family:ui-monospace,monospace; color:var(--accent); margin-bottom:4px; }
+    .field input { width:100%; padding:9px 12px; border-radius:8px; border:1px solid var(--border); background:#0c111c; color:#fff; font-size:14px; }
+    .banner { margin:36px 0 12px; background:linear-gradient(135deg,rgba(37,99,235,.18),rgba(124,58,237,.18)); border:1px solid rgba(96,165,250,.35); border-radius:16px; padding:22px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:14px; }
+    footer { border-top:1px solid var(--border); margin-top:36px; padding:22px 0; color:var(--muted); font-size:13px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; }
+    footer a { color:var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <a class="logo" href="index.html"><span class="logo-mark">&gt;_</span>PromptDock</a>
+      <div>
+        <a href="index.html">Home</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="https://github.com/swarajt2/promptdock/releases/latest">Install Free</a>
+      </div>
+    </nav>
+
+    <div class="header">
+      <div>
+        <h1>24 Free /Slash AI Prompt Templates</h1>
+        <p class="sub">Battle-tested prompts with dynamic <code>{{variables}}</code> for ChatGPT, Claude, Gemini &amp; Perplexity. Fill variables live in your browser or export the full pack straight into PromptDock.</p>
+      </div>
+      <button id="export-pack" class="btn primary" type="button">Download PromptDock Pack (.json)</button>
+    </div>
+
+    <div class="toolbar">
+      <input id="search" class="search" type="search" placeholder="Search prompts (e.g. /review, sql, cold email, refactor, rfc)..." />
+      <button class="cat active" data-cat="All">All (24)</button>
+      <button class="cat" data-cat="Engineering">Engineering</button>
+      <button class="cat" data-cat="Writing">Writing</button>
+      <button class="cat" data-cat="Research">Research</button>
+      <button class="cat" data-cat="Business">Business</button>
+      <button class="cat" data-cat="Data">Data &amp; SQL</button>
+    </div>
+
+    <div id="grid" class="grid"></div>
+
+    <div class="banner">
+      <div>
+        <strong style="font-size:17px;">Trigger all 24 templates by typing <code>/</code> inside ChatGPT, Claude, Gemini &amp; Perplexity</strong>
+        <div style="color:var(--muted);font-size:14px;">Install PromptDock free (100% local-first) or unlock unlimited templates + JSON pack import with Pro Lifetime ($29).</div>
+      </div>
+      <a class="btn primary" href="index.html#pricing">Get PromptDock &rarr;</a>
+    </div>
+
+    <footer>
+      <div>&copy; 2026 PromptDock · 100% Local-First AI Workspace</div>
+      <div><a href="index.html">Home</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></div>
+    </footer>
+  </div>
+
+  <div id="modal-bg" class="modal-bg">
+    <div class="modal">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+        <h3 id="modal-title" style="margin:0;">Fill Variables</h3>
+        <button id="modal-close" class="btn" type="button" style="padding:6px 12px;">Close</button>
+      </div>
+      <div id="modal-fields"></div>
+      <div style="font-size:12px;font-weight:700;color:var(--ok);margin:12px 0 6px;">RENDERED PROMPT</div>
+      <div id="modal-out" class="body-pre" style="max-height:240px;"></div>
+      <div style="display:flex;justify-content:flex-end;gap:10px;margin-top:14px;">
+        <button id="modal-copy" class="btn primary" type="button">Copy Rendered Prompt</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const TEMPLATES = [
+      { id:'tpl-review', cmd:'review', cat:'Engineering', title:'Staff-Level Code Review', body:'Act as a staff {{language}} engineer. Review this code for bugs, race conditions, security flaws, and maintainability. Output prioritized fixes with minimal diffs:\n\n```{{language}}\n{{code}}\n```' },
+      { id:'tpl-debug', cmd:'debug', cat:'Engineering', title:'Root-Cause Bug Triage', body:'Help me isolate the root cause of this {{stack}} error. List the top 3 hypotheses ordered by probability, the exact diagnostic command to verify each, and the safest fix:\n\nError:\n{{error}}\n\nContext:\n{{context}}' },
+      { id:'tpl-refactor', cmd:'refactor', cat:'Engineering', title:'Clean Architecture Refactor', body:'Refactor this {{language}} module to reduce cyclomatic complexity and improve testability while keeping 100% backwards compatibility. Goal: {{goal}}.\n\n```{{language}}\n{{code}}\n```' },
+      { id:'tpl-tests', cmd:'tests', cat:'Engineering', title:'Edge-Case Unit Test Suite', body:'Write comprehensive {{framework}} unit tests for the function below. Cover happy paths, null/empty inputs, boundary values, and failure modes:\n\n```{{language}}\n{{code}}\n```' },
+      { id:'tpl-rfc', cmd:'rfc', cat:'Engineering', title:'1-Page Engineering RFC', body:'Draft a concise 1-page engineering RFC for {{feature}}. Include: Problem Statement, Non-Goals, Proposed Design, Trade-offs & Alternatives, Rollout & Rollback Plan, and Observability metrics.' },
+      { id:'tpl-pr', cmd:'prdesc', cat:'Engineering', title:'Crisp Pull Request Description', body:'Turn this diff/summary into a clean GitHub PR description with sections: What Changed, Why, Verification Steps, and Risk/Rollback Notes:\n\n{{changes}}' },
+      { id:'tpl-regex', cmd:'regex', cat:'Engineering', title:'Safe Regex Builder & Explainer', body:'Write a linear-time (ReDoS-safe) {{flavor}} regex that matches {{pattern_goal}}. Provide 5 passing examples, 5 failing edge cases, and a token-by-token explanation.' },
+      { id:'tpl-perf', cmd:'perf', cat:'Engineering', title:'Latency & Bottleneck Audit', body:'Analyze this {{runtime}} workload experiencing {{symptom}}. Identify the top latency bottlenecks (CPU, I/O, N+1 queries, memory) and propose measurable benchmarks:\n\n{{details}}' },
+      { id:'tpl-tldr', cmd:'tldr', cat:'Research', title:'Executive 5-Bullet Summary', body:'Summarize the text below for {{audience}} in exactly 5 bullets: 1) Core Thesis, 2) Key Data/Evidence, 3) Main Risks, 4) Open Questions, 5) Recommended Action:\n\n{{text}}' },
+      { id:'tpl-compare', cmd:'compare', cat:'Research', title:'Decision Matrix Comparison', body:'Compare {{option_a}} vs {{option_b}} vs {{option_c}} for {{use_case}}. Build a Markdown table scoring Cost, Setup Time, Lock-in Risk, Scalability, and Maintenance, then give a clear recommendation.' },
+      { id:'tpl-steelman', cmd:'steelman', cat:'Research', title:'Steelman & Red-Team Critique', body:'Act as a sharp skeptic. First steelman my plan below, then list the 5 most likely reasons it could fail in the real world and how to de-risk each:\n\n{{plan}}' },
+      { id:'tpl-paper', cmd:'paper', cat:'Research', title:'Technical Paper Breakdown', body:'Explain this paper/article to a {{reader_level}}. Break down: Problem, Core Innovation, Benchmark Results, Limitations, and Practical Takeaways:\n\n{{paper_text}}' },
+      { id:'tpl-learn', cmd:'learn', cat:'Research', title:'80/20 Fast Skill Roadmap', body:'Create a 7-day 80/20 learning roadmap for {{topic}} tailored to someone who already knows {{background}}. Include 1 concrete daily mini-project and pitfalls to avoid.' },
+      { id:'tpl-polish', cmd:'polish', cat:'Writing', title:'Crisp Email / Message Polish', body:'Rewrite this message to sound {{tone}}, direct, and natural without corporate fluff. Keep it under {{max_words}} words:\n\n{{draft}}' },
+      { id:'tpl-docs', cmd:'docs', cat:'Writing', title:'Developer Quickstart README', body:'Write a clear, zero-fluff README Quickstart for {{product_name}} ({{one_liner}}). Include Prerequisites, 3-step Install, Minimal Working Example, and Troubleshooting.' },
+      { id:'tpl-thread', cmd:'thread', cat:'Writing', title:'High-Signal Launch Post', body:'Turn these raw notes into a punchy {{platform}} launch post for {{product}}. Lead with the concrete user pain point, show 3 specific proof points, avoid hype words, and end with one clear CTA:\n\n{{notes}}' },
+      { id:'tpl-meeting', cmd:'notes', cat:'Writing', title:'Meeting Notes to Action Items', body:'Convert this raw transcript into structured notes: 1) Decisions Made, 2) Action Items table (Owner, Task, Due Date), 3) Unresolved Risks:\n\n{{transcript}}' },
+      { id:'tpl-cold', cmd:'outreach', cat:'Business', title:'No-Fluff Cold Outreach', body:'Write a 90-word cold message to {{recipient_role}} at {{company_type}} about {{value_prop}}. Reference a specific observable problem, avoid clichés, and end with a low-friction question.' },
+      { id:'tpl-pricing', cmd:'pricing', cat:'Business', title:'SaaS Pricing & Positioning Check', body:'Evaluate this pricing structure for {{product}} targeting {{customer_segment}}. Identify willingness-to-pay leaks, anchoring improvements, and free-to-paid upgrade triggers:\n\n{{current_pricing}}' },
+      { id:'tpl-landing', cmd:'hero', cat:'Business', title:'Landing Page Conversion Audit', body:'Critique this landing page copy for {{product}}. Rewrite the Headline, Subheadline, and Primary CTA to maximize clarity in 5 seconds:\n\n{{copy}}' },
+      { id:'tpl-reply', cmd:'support', cat:'Business', title:'Empathetic Customer Reply', body:'Draft a calm, helpful customer support reply addressing {{issue}}. Policy/constraint: {{policy}}. Acknowledge frustration, give clear next steps, and keep it concise.' },
+      { id:'tpl-sql', cmd:'sql', cat:'Data', title:'SQL Query & Index Optimizer', body:'Optimize this {{dialect}} query for {{table_size}} rows. Rewrite the SQL if needed, suggest exact indexes, and explain why the execution plan improves:\n\n```sql\n{{query}}\n```' },
+      { id:'tpl-kpi', cmd:'kpi', cat:'Data', title:'Metrics & Funnel Diagnosis', body:'Analyze these funnel metrics for {{product}}: {{metrics}}. Pinpoint the highest-leverage drop-off stage and propose 3 testable experiments ranked by ICE score.' },
+      { id:'tpl-schema', cmd:'schema', cat:'Data', title:'Database Schema Design Review', body:'Design a normalized {{dialect}} schema for {{domain}}. Include primary/foreign keys, critical indexes, constraints, and common access-pattern queries.' }
+    ];
+
+    let activeCat = 'All';
+    let query = '';
+
+    function extractVars(body) {
+      const out = [], seen = new Set();
+      const re = /\{\{\s*([a-zA-Z0-9_.-]+)\s*\}\}/g;
+      let m;
+      while ((m = re.exec(body)) !== null) if (!seen.has(m[1])) { seen.add(m[1]); out.push(m[1]); }
+      return out;
+    }
+
+    function renderGrid() {
+      const grid = document.getElementById('grid');
+      grid.innerHTML = '';
+      const q = query.trim().toLowerCase();
+      const filtered = TEMPLATES.filter(t =>
+        (activeCat === 'All' || t.cat === activeCat) &&
+        (!q || t.title.toLowerCase().includes(q) || t.cmd.toLowerCase().includes(q) || t.body.toLowerCase().includes(q) || t.cat.toLowerCase().includes(q))
+      );
+      filtered.forEach(t => {
+        const card = document.createElement('div');
+        card.className = 'card';
+        card.innerHTML = `
+          <div class="card-top">
+            <span class="cmd">/${t.cmd}</span>
+            <span class="tag">${t.cat}</span>
+          </div>
+          <h3>${t.title}</h3>
+          <div class="body-pre"></div>
+          <div class="card-actions">
+            <button type="button" class="use">Fill {{Vars}}</button>
+            <button type="button" class="copy">Copy Raw</button>
+          </div>`;
+        card.querySelector('.body-pre').textContent = t.body;
+        card.querySelector('.use').onclick = () => openModal(t);
+        card.querySelector('.copy').onclick = async (e) => {
+          try { await navigator.clipboard.writeText(t.body); } catch {}
+          e.target.textContent = 'Copied!';
+          setTimeout(() => { e.target.textContent = 'Copy Raw'; }, 1300);
+        };
+        grid.appendChild(card);
+      });
+    }
+
+    function openModal(t) {
+      const vars = extractVars(t.body);
+      const vals = {};
+      document.getElementById('modal-title').textContent = `/${t.cmd} — ${t.title}`;
+      const fBox = document.getElementById('modal-fields');
+      fBox.innerHTML = '';
+      const update = () => {
+        document.getElementById('modal-out').textContent = t.body.replace(/\{\{\s*([a-zA-Z0-9_.-]+)\s*\}\}/g, (_, k) => vals[k] || `{{${k}}}`);
+      };
+      vars.forEach(v => {
+        const div = document.createElement('div');
+        div.className = 'field';
+        div.innerHTML = `<label>{{${v}}}</label><input type="text" placeholder="Enter ${v}..." />`;
+        div.querySelector('input').oninput = (e) => { vals[v] = e.target.value; update(); };
+        fBox.appendChild(div);
+      });
+      update();
+      document.getElementById('modal-bg').classList.add('open');
+    }
+
+    document.getElementById('modal-close').onclick = () => document.getElementById('modal-bg').classList.remove('open');
+    document.getElementById('modal-bg').onclick = (e) => { if (e.target.id === 'modal-bg') e.target.classList.remove('open'); };
+    document.getElementById('modal-copy').onclick = async () => {
+      try { await navigator.clipboard.writeText(document.getElementById('modal-out').textContent); } catch {}
+      const b = document.getElementById('modal-copy');
+      b.textContent = 'Copied!';
+      setTimeout(() => { b.textContent = 'Copy Rendered Prompt'; }, 1400);
+    };
+
+    document.querySelectorAll('.cat').forEach(btn => {
+      btn.onclick = () => {
+        document.querySelectorAll('.cat').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeCat = btn.dataset.cat;
+        renderGrid();
+      };
+    });
+    document.getElementById('search').oninput = (e) => { query = e.target.value; renderGrid(); };
+
+    document.getElementById('export-pack').onclick = () => {
+      const catFolders = {
+        Engineering: { id:'f-eng', name:'Engineering', color:'#60a5fa' },
+        Research: { id:'f-res', name:'Research', color:'#a78bfa' },
+        Writing: { id:'f-wrt', name:'Writing', color:'#34d399' },
+        Business: { id:'f-biz', name:'Business', color:'#fbbf24' },
+        Data: { id:'f-dat', name:'Data & SQL', color:'#f472b6' },
+      };
+      const payload = {
+        folders: Object.values(catFolders),
+        chats: [],
+        prompts: TEMPLATES.map(t => ({
+          id: t.id,
+          title: t.title,
+          shortcut: t.cmd,
+          folderId: catFolders[t.cat].id,
+          body: t.body,
+          createdAt: '2026-12-15T00:00:00Z'
+        }))
+      };
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'promptdock-24-starter-pack.json';
+      a.click();
+    };
+
+    renderGrid();
+  </script>
+</body>
+</html>
