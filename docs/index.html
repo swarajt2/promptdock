@@ -4,45 +4,101 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>PromptDock — Unified Folders, /Slash Prompts &amp; Export for ChatGPT, Claude, Gemini &amp; Perplexity</title>
-  <meta name="description" content="Organize ChatGPT, Claude, Gemini & Perplexity chats into unified folders, trigger reusable /slash prompt templates with variables, and export clean Markdown. 100% local-first privacy." />
+  <meta name="description" content="Organize ChatGPT, Claude, Gemini & Perplexity chats into unified folders, trigger reusable /slash prompt templates with {{variables}}, and export clean Markdown or JSON. 100% local-first privacy." />
+  <link rel="canonical" href="https://swarajt2.github.io/promptdock/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="PromptDock — One Local-First Vault for ChatGPT, Claude, Gemini & Perplexity" />
+  <meta property="og:description" content="Unified cross-AI folders, /slash prompt templates with {{variables}}, and 1-click Markdown/JSON export. Zero cloud tracking. Free forever + $29 Pro Lifetime." />
+  <meta property="og:url" content="https://swarajt2.github.io/promptdock/" />
+  <meta property="og:image" content="https://swarajt2.github.io/promptdock/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PromptDock — Unified Folders & /Slash Prompts for ChatGPT, Claude, Gemini & Perplexity" />
+  <meta name="twitter:description" content="Stop hunting across 4 AI sidebars. 100% local-first browser extension with /slash templates, {{variables}}, and clean Markdown/JSON export." />
+  <meta name="twitter:image" content="https://swarajt2.github.io/promptdock/og-image.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "PromptDock",
+    "applicationCategory": "BrowserApplication",
+    "operatingSystem": "Chrome, Edge, Brave, Firefox",
+    "description": "Local-first browser extension to organize ChatGPT, Claude, Gemini, and Perplexity chats into unified folders, insert /slash prompt templates with dynamic variables, and export clean Markdown or JSON.",
+    "url": "https://swarajt2.github.io/promptdock/",
+    "image": "https://swarajt2.github.io/promptdock/product-cover.png",
+    "offers": [
+      { "@type": "Offer", "price": "0", "priceCurrency": "USD", "name": "Free Forever" },
+      { "@type": "Offer", "price": "29", "priceCurrency": "USD", "name": "Pro Lifetime" }
+    ]
+  }
+  </script>
   <style>
-    :root { --bg:#0b0e14; --surface:#131823; --border:#242d42; --text:#eef2f8; --muted:#9aa6be; --accent:#60a5fa; --grad:linear-gradient(135deg,#2563eb,#7c3aed); --ok:#4ade80; }
+    :root { --bg:#0b0e14; --surface:#131823; --surface2:#192133; --border:#242d42; --text:#eef2f8; --muted:#9aa6be; --accent:#60a5fa; --purple:#a78bfa; --grad:linear-gradient(135deg,#2563eb,#7c3aed); --ok:#4ade80; }
     * { box-sizing:border-box; }
     body { margin:0; background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; line-height:1.6; }
-    .container { max-width:960px; margin:0 auto; padding:24px 20px; }
-    nav { display:flex; justify-content:space-between; align-items:center; padding:8px 0 36px; }
-    .logo { font-weight:800; font-size:20px; display:flex; align-items:center; gap:10px; }
+    .container { max-width:1020px; margin:0 auto; padding:24px 20px; }
+    nav { display:flex; justify-content:space-between; align-items:center; padding:8px 0 32px; gap:12px; flex-wrap:wrap; }
+    .logo { font-weight:800; font-size:20px; display:flex; align-items:center; gap:10px; color:#fff; text-decoration:none; }
     .logo-mark { background:var(--grad); padding:4px 9px; border-radius:9px; font-family:ui-monospace,monospace; font-size:15px; }
-    nav a { color:var(--muted); text-decoration:none; margin-left:18px; font-size:14px; font-weight:500; }
-    nav a:hover { color:#fff; }
-    .hero { text-align:center; padding:28px 0 48px; }
-    .pill { display:inline-block; background:rgba(96,165,250,.12); border:1px solid rgba(96,165,250,.35); color:var(--accent); padding:4px 12px; border-radius:999px; font-size:13px; font-weight:600; margin-bottom:16px; }
-    h1 { font-size:clamp(30px,5vw,48px); line-height:1.15; margin:0 0 16px; letter-spacing:-0.02em; }
-    .sub { max-width:640px; margin:0 auto 28px; color:var(--muted); font-size:17px; }
+    nav .links { display:flex; gap:18px; flex-wrap:wrap; align-items:center; }
+    nav .links a { color:var(--muted); text-decoration:none; font-size:14px; font-weight:500; }
+    nav .links a:hover { color:#fff; }
+    .hero { text-align:center; padding:20px 0 36px; }
+    .pill { display:inline-block; background:rgba(96,165,250,.12); border:1px solid rgba(96,165,250,.35); color:var(--accent); padding:5px 14px; border-radius:999px; font-size:13px; font-weight:600; margin-bottom:16px; }
+    h1 { font-size:clamp(30px,5vw,50px); line-height:1.12; margin:0 0 16px; letter-spacing:-0.025em; }
+    h2 { font-size:clamp(24px,3.5vw,32px); letter-spacing:-0.02em; margin:0 0 10px; }
+    .sub { max-width:660px; margin:0 auto 28px; color:var(--muted); font-size:17px; }
     .cta-row { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
-    .btn { display:inline-block; padding:12px 22px; border-radius:10px; font-weight:700; text-decoration:none; font-size:15px; border:1px solid var(--border); color:#fff; background:var(--surface); }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:12px 22px; border-radius:10px; font-weight:700; text-decoration:none; font-size:15px; border:1px solid var(--border); color:#fff; background:var(--surface); cursor:pointer; }
+    .btn:hover { border-color:#445478; }
     .btn.primary { background:var(--grad); border-color:rgba(255,255,255,.2); box-shadow:0 8px 26px rgba(37,99,235,.35); }
-    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; margin:32px 0; }
+    .hero-shot { margin:36px auto 12px; border-radius:16px; overflow:hidden; border:1px solid var(--border); box-shadow:0 24px 64px rgba(0,0,0,.55); background:#0d121e; }
+    .hero-shot img { width:100%; display:block; }
+    .shot-tabs { display:flex; justify-content:center; gap:10px; flex-wrap:wrap; margin-top:16px; }
+    .shot-tab { padding:8px 14px; border-radius:999px; border:1px solid var(--border); background:var(--surface); color:var(--muted); font-size:13px; font-weight:600; cursor:pointer; }
+    .shot-tab.active { background:rgba(37,99,235,.22); border-color:var(--accent); color:#fff; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:16px; margin:44px 0; }
     .card { background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:20px; }
     .card h3 { margin:0 0 8px; font-size:17px; }
     .card p { margin:0; color:var(--muted); font-size:14px; }
-    .pricing { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px; margin:24px 0 48px; }
-    .price-card { background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:24px; display:flex; flex-direction:column; gap:12px; }
+    .demo-box { background:var(--surface); border:1px solid var(--border); border-radius:18px; padding:24px; margin:48px 0; }
+    .demo-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:20px; margin-top:18px; }
+    .demo-pills { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:14px; }
+    .tpl-btn { padding:7px 12px; border-radius:8px; border:1px solid var(--border); background:var(--surface2); color:var(--text); font-family:ui-monospace,monospace; font-size:13px; cursor:pointer; }
+    .tpl-btn.active { border-color:var(--accent); background:rgba(37,99,235,.22); }
+    .field { margin-bottom:12px; }
+    .field label { display:block; font-size:12px; font-family:ui-monospace,monospace; color:var(--accent); margin-bottom:4px; }
+    .field input { width:100%; padding:10px 12px; border-radius:8px; border:1px solid var(--border); background:#0c111c; color:#fff; font-size:14px; }
+    .preview-out { background:#0c111c; border:1px solid var(--border); border-radius:12px; padding:16px; font-family:ui-monospace,monospace; font-size:13px; white-space:pre-wrap; color:#dbeafe; min-height:175px; }
+    table.cmp { width:100%; border-collapse:collapse; margin:22px 0 48px; background:var(--surface); border-radius:14px; overflow:hidden; border:1px solid var(--border); font-size:14px; }
+    table.cmp th, table.cmp td { padding:13px 16px; text-align:left; border-bottom:1px solid var(--border); }
+    table.cmp th { background:var(--surface2); color:#fff; font-weight:700; }
+    table.cmp td:nth-child(2) { color:#fff; font-weight:600; background:rgba(37,99,235,.08); }
+    .yes { color:var(--ok); font-weight:700; }
+    .no { color:#f87171; }
+    .pricing { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:18px; margin:24px 0 48px; }
+    .price-card { background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:26px; display:flex; flex-direction:column; gap:14px; }
     .price-card.featured { border-color:#60a5fa; box-shadow:0 0 0 1px rgba(96,165,250,.35); }
-    .price { font-size:34px; font-weight:800; }
+    .price { font-size:36px; font-weight:800; }
     .price span { font-size:14px; font-weight:500; color:var(--muted); }
-    ul.feats { list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:8px; font-size:14px; color:var(--muted); }
+    ul.feats { list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:9px; font-size:14px; color:var(--muted); }
     ul.feats li::before { content:"✓ "; color:var(--ok); font-weight:700; }
+    .faq { display:grid; gap:12px; margin:24px 0 52px; }
+    details.faq-item { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:14px 18px; }
+    details.faq-item summary { cursor:pointer; font-weight:600; font-size:15px; }
+    details.faq-item p { margin:10px 0 0; color:var(--muted); font-size:14px; }
     footer { border-top:1px solid var(--border); padding:24px 0; color:var(--muted); font-size:13px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; }
     footer a { color:var(--muted); }
+    code { background:rgba(148,163,184,.12); padding:2px 6px; border-radius:5px; font-family:ui-monospace,monospace; font-size:0.9em; }
   </style>
 </head>
 <body>
   <div class="container">
     <nav>
-      <div class="logo"><span class="logo-mark">&gt;_</span>PromptDock</div>
-      <div>
-        <a href="#features">Features</a>
+      <a class="logo" href="index.html"><span class="logo-mark">&gt;_</span>PromptDock</a>
+      <div class="links">
+        <a href="#demo">Live Demo</a>
+        <a href="templates.html">Free Prompt Vault</a>
+        <a href="#compare">Compare</a>
         <a href="#pricing">Pricing</a>
         <a href="privacy.html">Privacy</a>
         <a href="https://github.com/swarajt2/promptdock">GitHub</a>
@@ -50,12 +106,22 @@
     </nav>
 
     <section class="hero">
-      <div class="pill">Works on ChatGPT · Claude · Gemini · Perplexity</div>
-      <h1>One Local-First Vault for All Your AI Chats &amp; Prompts</h1>
-      <p class="sub">Stop hunting through 4 different AI sidebars. Organize threads into unified folders, type <code>/slash</code> prompt templates with dynamic <code>{{variables}}</code>, and export clean Markdown — with zero cloud tracking.</p>
+      <div class="pill">Works on ChatGPT · Claude · Gemini · Perplexity · Chrome, Edge &amp; Firefox</div>
+      <h1>One Local-First Vault for All Your AI Chats &amp; /Slash Prompts</h1>
+      <p class="sub">Stop hunting through 4 different AI sidebars. Organize threads into unified folders, type <code>/slash</code> prompt templates with dynamic <code>{{variables}}</code>, and export clean Markdown or JSON — with zero cloud tracking.</p>
       <div class="cta-row">
-        <a class="btn primary" href="https://github.com/swarajt2/promptdock/releases">Install Extension (Free)</a>
-        <a class="btn" href="#pricing">View Pro Plans</a>
+        <a class="btn primary" href="https://github.com/swarajt2/promptdock/releases/latest">Download Extension (Free)</a>
+        <a class="btn" href="templates.html">Browse 24 Free Prompt Templates</a>
+        <a class="btn" href="#pricing">Pro Lifetime — $29</a>
+      </div>
+
+      <div class="hero-shot">
+        <img id="preview-img" src="store-screenshot-1.png" alt="PromptDock unified cross-AI sidebar showing ChatGPT, Claude, Gemini, and Perplexity folders" />
+      </div>
+      <div class="shot-tabs">
+        <button class="shot-tab active" data-src="store-screenshot-1.png">1. Unified Cross-AI Folders</button>
+        <button class="shot-tab" data-src="store-screenshot-2.png">2. /Slash Prompts + {{Variables}}</button>
+        <button class="shot-tab" data-src="store-screenshot-3.png">3. Markdown/JSON Export &amp; Privacy</button>
       </div>
     </section>
 
@@ -66,21 +132,93 @@
       </div>
       <div class="card">
         <h3>/Slash Templates + Variables</h3>
-        <p>Type <code>/review</code> or <code>/tldr</code> inside any AI chat box. Fill <code>{{variables}}</code> in a quick popup and inject clean prompts in one second.</p>
+        <p>Type <code>/review</code> or <code>/tldr</code> inside any AI chat box. Fill <code>{{variables}}</code> in a quick modal and inject clean prompts in one second.</p>
       </div>
       <div class="card">
         <h3>1-Click Markdown &amp; JSON Export</h3>
-        <p>Extract full conversations cleanly into Markdown or JSON without copy-paste formatting mess.</p>
+        <p>Archive full conversations cleanly into Obsidian, Notion, or GitHub Markdown/JSON without broken copy-paste formatting.</p>
       </div>
       <div class="card">
         <h3>100% Local-First Privacy</h3>
-        <p>Stored exclusively in your browser's local storage. No analytics, no telemetry, no server ever sees your conversations. Even Pro licenses verify cryptographically offline.</p>
+        <p>Stored exclusively in your browser's local storage. No analytics, no telemetry, no server ever reads your chats. Even Pro licenses verify cryptographically offline.</p>
+      </div>
+    </section>
+
+    <section id="demo" class="demo-box">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+        <div>
+          <h2 style="margin-bottom:4px;">Try the /Slash + <code>{{Variable}}</code> Engine Live</h2>
+          <p style="margin:0;color:var(--muted);font-size:14px;">Pick a shortcut, edit the variables, and see how PromptDock compiles your prompt before injecting it into ChatGPT, Claude, Gemini, or Perplexity.</p>
+        </div>
+        <a class="btn" href="templates.html" style="font-size:13px;padding:9px 14px;">Open Full 24-Template Library &rarr;</a>
+      </div>
+      <div class="demo-grid">
+        <div>
+          <div class="demo-pills" id="demo-pills"></div>
+          <div id="demo-fields"></div>
+        </div>
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+            <span style="font-size:12px;font-weight:700;color:var(--ok);letter-spacing:.04em;">COMPILED PROMPT PREVIEW</span>
+            <button class="tpl-btn" id="demo-copy" type="button">Copy Prompt</button>
+          </div>
+          <div class="preview-out" id="demo-output"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="compare">
+      <h2 style="text-align:center;">Why Switch to PromptDock?</h2>
+      <p style="text-align:center;color:var(--muted);margin-top:0;">Most AI folder extensions lock you into one provider, upload your chats to their cloud, and charge $10/month forever.</p>
+      <div style="overflow-x:auto;">
+        <table class="cmp">
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>PromptDock</th>
+              <th>Single-AI Folder Extensions</th>
+              <th>Native AI Sidebars</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>ChatGPT + Claude + Gemini + Perplexity</td>
+              <td><span class="yes">✓ All 4 in 1 Vault</span></td>
+              <td><span class="no">✗ ChatGPT only</span></td>
+              <td><span class="no">✗ Siloed per site</span></td>
+            </tr>
+            <tr>
+              <td>/Slash Prompts with <code>{{variables}}</code></td>
+              <td><span class="yes">✓ Built-in Modal</span></td>
+              <td>Basic static snippets</td>
+              <td><span class="no">✗ None</span></td>
+            </tr>
+            <tr>
+              <td>1-Click Clean Markdown &amp; JSON Export</td>
+              <td><span class="yes">✓ Both Formats</span></td>
+              <td>Paid add-on</td>
+              <td><span class="no">✗ Messy copy-paste</span></td>
+            </tr>
+            <tr>
+              <td>100% Local-First (Zero Cloud Sync Tracking)</td>
+              <td><span class="yes">✓ Browser Local Only</span></td>
+              <td><span class="no">✗ Account + cloud telemetry</span></td>
+              <td>Cloud-only</td>
+            </tr>
+            <tr>
+              <td>Pricing</td>
+              <td><span class="yes">Free + $29 Lifetime</span></td>
+              <td>$8–$12 / month ($120+/yr)</td>
+              <td>Included</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
     </section>
 
     <section id="pricing">
       <h2 style="text-align:center;margin-bottom:8px;">Simple, Honest Pricing</h2>
-      <p style="text-align:center;color:var(--muted);margin-top:0;">Start free forever. Upgrade once for unlimited power across every browser.</p>
+      <p style="text-align:center;color:var(--muted);margin-top:0;">Start free forever. Upgrade once for unlimited vaults across every browser. 14-day money-back guarantee.</p>
       <div class="pricing">
         <div class="price-card">
           <div style="font-weight:700;color:var(--muted);">FREE</div>
@@ -91,7 +229,7 @@
             <li>Up to 10 /slash prompt templates</li>
             <li>Clean Markdown copy &amp; .md download</li>
           </ul>
-          <a class="btn" href="https://github.com/swarajt2/promptdock/releases" style="margin-top:auto;">Download Free</a>
+          <a class="btn" href="https://github.com/swarajt2/promptdock/releases/latest" style="margin-top:auto;">Download Free</a>
         </div>
 
         <div class="price-card featured">
@@ -99,9 +237,9 @@
           <div class="price">$29 <span>one-time</span></div>
           <ul class="feats">
             <li>Unlimited folders, saved chats &amp; prompts</li>
-            <li>JSON conversation export</li>
+            <li>Structured JSON conversation export</li>
             <li>Full Vault JSON backup &amp; portable transfer</li>
-            <li>Offline cryptographic license key (zero tracking)</li>
+            <li>Instant license key (up to 3 browser activations)</li>
             <li>All future v1.x updates included</li>
           </ul>
           <a class="btn primary" href="https://checkout.dodopayments.com/buy/pdt_0Nu5OnmykmH63ovHaBwUj?quantity=1" style="margin-top:auto;">Buy Pro Lifetime — $29</a>
@@ -109,10 +247,110 @@
       </div>
     </section>
 
+    <section id="faq">
+      <h2 style="text-align:center;">Frequently Asked Questions</h2>
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary>Does PromptDock ever read or send my AI conversations to a server?</summary>
+          <p>Never. All folders, bookmarks, and prompt templates stay strictly inside your browser's local storage. The only optional network request happens once when you click "Activate" with a Pro license key.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Which browsers are supported?</summary>
+          <p>PromptDock is a standard Manifest V3 extension supporting Google Chrome, Microsoft Edge, Brave, Arc, Opera, and Mozilla Firefox (109+).</p>
+        </details>
+        <details class="faq-item">
+          <summary>How does the $29 Pro Lifetime license work?</summary>
+          <p>After checkout, your Pro license key is emailed immediately. Paste it inside the PromptDock popup to unlock unlimited folders, chats, prompts, JSON export, and full vault backup on up to 3 browsers. Includes a 14-day no-questions-asked refund policy.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Can I back up or transfer my prompts to another computer?</summary>
+          <p>Yes! Pro includes 1-click full Vault JSON export and import so you can back up your entire library or move it between Chrome, Edge, and Firefox anytime.</p>
+        </details>
+      </div>
+    </section>
+
     <footer>
       <div>&copy; 2026 PromptDock · Built for power AI users</div>
-      <div><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms &amp; Refunds</a> · <a href="https://github.com/swarajt2/promptdock">Source &amp; Releases</a></div>
+      <div><a href="templates.html">Prompt Vault</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms &amp; Refunds</a> · <a href="https://github.com/swarajt2/promptdock">Source &amp; Releases</a></div>
     </footer>
   </div>
+
+  <script>
+    // Screenshot switcher
+    document.querySelectorAll('.shot-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.shot-tab').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById('preview-img').src = btn.dataset.src;
+      });
+    });
+
+    // Live interactive /slash template demo
+    const DEMOS = [
+      {
+        cmd: '/review',
+        body: 'Act as a staff {{language}} engineer.\nReview the code below focusing on {{focus}}.\nReturn concrete fixes ranked by severity:\n\n```{{language}}\n{{code_or_diff}}\n```',
+        defaults: { language: 'TypeScript', focus: 'security, edge cases & performance', code_or_diff: '// paste PR diff here' }
+      },
+      {
+        cmd: '/tldr',
+        body: 'Summarize the following for {{audience}} in {{bullets}} crisp bullet points.\nHighlight key risks, decisions needed, and next steps:\n\n{{source_text}}',
+        defaults: { audience: 'engineering leadership', bullets: '5', source_text: '[paste meeting notes or RFC]' }
+      },
+      {
+        cmd: '/sql',
+        body: 'Optimize this {{dialect}} query for a table with {{row_count}} rows.\nSuggest exact composite indexes and explain the query plan:\n\n```sql\n{{query}}\n```',
+        defaults: { dialect: 'PostgreSQL 16', row_count: '50M', query: 'SELECT * FROM orders WHERE org_id = $1 ORDER BY created_at DESC LIMIT 50;' }
+      }
+    ];
+    let current = 0;
+    let state = { ...DEMOS[0].defaults };
+
+    function renderDemo() {
+      const d = DEMOS[current];
+      const pills = document.getElementById('demo-pills');
+      pills.innerHTML = '';
+      DEMOS.forEach((item, idx) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'tpl-btn' + (idx === current ? ' active' : '');
+        b.textContent = item.cmd;
+        b.onclick = () => { current = idx; state = { ...DEMOS[idx].defaults }; renderDemo(); };
+        pills.appendChild(b);
+      });
+
+      const fields = document.getElementById('demo-fields');
+      fields.innerHTML = '';
+      Object.keys(d.defaults).forEach(k => {
+        const wrap = document.createElement('div');
+        wrap.className = 'field';
+        const lbl = document.createElement('label');
+        lbl.textContent = '{{' + k + '}}';
+        const inp = document.createElement('input');
+        inp.value = state[k] ?? '';
+        inp.oninput = (e) => { state[k] = e.target.value; updateOutput(); };
+        wrap.appendChild(lbl);
+        wrap.appendChild(inp);
+        fields.appendChild(wrap);
+      });
+      updateOutput();
+    }
+
+    function updateOutput() {
+      const d = DEMOS[current];
+      const text = d.body.replace(/\{\{(\w+)\}\}/g, (_, k) => state[k] || '{{' + k + '}}');
+      document.getElementById('demo-output').textContent = text;
+    }
+
+    document.getElementById('demo-copy').addEventListener('click', async () => {
+      const text = document.getElementById('demo-output').textContent;
+      try { await navigator.clipboard.writeText(text); } catch {}
+      const btn = document.getElementById('demo-copy');
+      btn.textContent = 'Copied!';
+      setTimeout(() => { btn.textContent = 'Copy Prompt'; }, 1400);
+    });
+
+    renderDemo();
+  </script>
 </body>
 </html>
