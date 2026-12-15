@@ -45,6 +45,14 @@ PRO LIFETIME ($29 one-time):
 
 ---
 
+## Visual Assets (Ready to Upload)
+- **Store Icon / Cover (1024×1024)**: `docs/product-cover.png`
+- **Small Promo Tile (440×280)**: `docs/store-promo-small.png`
+- **Screenshot 1 (1280×800 — Unified Cross-AI Folders)**: `docs/store-screenshot-1.png`
+- **Screenshot 2 (1280×800 — /Slash Prompts + {{Variables}})**: `docs/store-screenshot-2.png`
+- **Screenshot 3 (1280×800 — Markdown/JSON Export & Privacy)**: `docs/store-screenshot-3.png`
+- **Social OpenGraph Card (1200×630)**: `docs/og-image.png`
+
 ## Store Upload Links
 1. **Firefox Add-ons (Free)**: https://addons.mozilla.org/developers/addon/submit/distribution
 2. **Microsoft Edge Add-ons (Free)**: https://partner.microsoft.com/en-us/dashboard/microsoftedge/overview
