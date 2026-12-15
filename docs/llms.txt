@@ -15,7 +15,7 @@
 
 ## Pricing
 - Free Forever: 3 folders, 15 saved chats, 10 /slash prompt templates, clean Markdown export.
-- Pro Lifetime ($29 one-time, no subscription): Unlimited folders, saved chats, and prompt templates; structured JSON conversation export; full portable Vault JSON backup/import; up to 3 browser activations; 14-day refund policy.
+- Pro Lifetime ($29 one-time, no subscription): Unlimited folders, saved chats, and prompt templates; structured JSON conversation export; full portable Vault JSON backup/import; up to 3 browser activations.
 
 ## Privacy Architecture
 - Zero analytics, zero telemetry, zero remote storage of user prompts or AI conversations.
