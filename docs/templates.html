@@ -3,108 +3,165 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#080912" />
   <title>Free AI Prompt Vault — 24 /Slash Templates with {{Variables}} | PromptDock</title>
   <meta name="description" content="24 free, battle-tested prompt templates with live {{variable}} placeholders for ChatGPT, Claude, Gemini, and Perplexity. Copy in 1 click or download as a PromptDock JSON pack." />
   <link rel="canonical" href="https://swarajt2.github.io/promptdock/templates.html" />
   <meta property="og:title" content="24 Free /Slash AI Prompt Templates with {{Variables}} — PromptDock" />
   <meta property="og:description" content="Interactive prompt library for engineering, writing, research, SQL, and marketing. Fill variables live, copy in 1 click, or import directly into PromptDock." />
   <meta property="og:image" content="https://swarajt2.github.io/promptdock/og-image.png" />
-  <style>
-    :root { --bg:#0b0e14; --surface:#131823; --surface2:#192133; --border:#242d42; --text:#eef2f8; --muted:#9aa6be; --accent:#60a5fa; --grad:linear-gradient(135deg,#2563eb,#7c3aed); --ok:#4ade80; }
-    * { box-sizing:border-box; }
-    body { margin:0; background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; line-height:1.6; }
-    .container { max-width:1060px; margin:0 auto; padding:24px 20px; }
-    nav { display:flex; justify-content:space-between; align-items:center; padding:8px 0 28px; flex-wrap:wrap; gap:12px; }
-    .logo { font-weight:800; font-size:20px; display:flex; align-items:center; gap:10px; color:#fff; text-decoration:none; }
-    .logo-mark { background:var(--grad); padding:4px 9px; border-radius:9px; font-family:ui-monospace,monospace; font-size:15px; }
-    nav a { color:var(--muted); text-decoration:none; margin-left:16px; font-size:14px; font-weight:500; }
-    nav a:hover { color:#fff; }
-    .header { display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:16px; margin-bottom:24px; }
-    h1 { margin:0 0 8px; font-size:clamp(26px,4vw,38px); line-height:1.15; }
-    .sub { margin:0; color:var(--muted); max-width:640px; }
-    .btn { display:inline-flex; align-items:center; gap:8px; padding:10px 16px; border-radius:10px; font-weight:700; text-decoration:none; font-size:14px; border:1px solid var(--border); color:#fff; background:var(--surface); cursor:pointer; }
-    .btn.primary { background:var(--grad); border-color:rgba(255,255,255,.2); }
-    .toolbar { display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin-bottom:22px; }
-    .search { flex:1; min-width:220px; padding:10px 14px; border-radius:10px; border:1px solid var(--border); background:var(--surface); color:#fff; font-size:14px; }
-    .cat { padding:8px 14px; border-radius:999px; border:1px solid var(--border); background:var(--surface); color:var(--muted); font-size:13px; font-weight:600; cursor:pointer; }
-    .cat.active { background:rgba(37,99,235,.22); border-color:var(--accent); color:#fff; }
-    .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(310px,1fr)); gap:16px; }
-    .card { background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:18px; display:flex; flex-direction:column; gap:10px; }
-    .card-top { display:flex; justify-content:space-between; align-items:center; gap:8px; }
-    .cmd { font-family:ui-monospace,monospace; font-size:13px; font-weight:700; color:var(--accent); background:rgba(96,165,250,.12); padding:3px 9px; border-radius:7px; }
-    .tag { font-size:11px; color:var(--muted); border:1px solid var(--border); padding:2px 8px; border-radius:999px; }
-    .card h3 { margin:0; font-size:16px; }
-    .body-pre { background:#0c111c; border:1px solid var(--border); border-radius:10px; padding:12px; font-family:ui-monospace,monospace; font-size:12px; color:#cbd5e1; white-space:pre-wrap; max-height:140px; overflow:auto; }
-    .card-actions { display:flex; gap:8px; margin-top:auto; }
-    .card-actions button { flex:1; padding:8px 10px; border-radius:8px; border:1px solid var(--border); background:var(--surface2); color:#fff; font-size:13px; font-weight:600; cursor:pointer; }
-    .card-actions button.use { background:rgba(37,99,235,.25); border-color:var(--accent); }
-    .modal-bg { position:fixed; inset:0; background:rgba(0,0,0,.72); display:none; align-items:center; justify-content:center; padding:20px; z-index:50; }
-    .modal-bg.open { display:flex; }
-    .modal { width:100%; max-width:640px; background:var(--surface); border:1px solid var(--accent); border-radius:16px; padding:22px; max-height:90vh; overflow:auto; }
-    .field { margin-bottom:10px; }
-    .field label { display:block; font-size:12px; font-family:ui-monospace,monospace; color:var(--accent); margin-bottom:4px; }
-    .field input { width:100%; padding:9px 12px; border-radius:8px; border:1px solid var(--border); background:#0c111c; color:#fff; font-size:14px; }
-    .banner { margin:36px 0 12px; background:linear-gradient(135deg,rgba(37,99,235,.18),rgba(124,58,237,.18)); border:1px solid rgba(96,165,250,.35); border-radius:16px; padding:22px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:14px; }
-    footer { border-top:1px solid var(--border); margin-top:36px; padding:22px 0; color:var(--muted); font-size:13px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; }
-    footer a { color:var(--muted); }
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+<style>
+:root{--bg:#080912;--bg2:#0d0e1b;--surface:#0f1120;--surface2:#151729;--border:rgba(148,155,200,.14);--border2:rgba(148,155,200,.26);--text:#f1f2fa;--text2:#c3c6df;--muted:#8d92b3;--indigo:#6366f1;--violet:#8b5cf6;--accent:#a5b4fc;--grad:linear-gradient(135deg,#6366f1,#8b5cf6);--ok:#4ade80;--bad:#f87171;--mono:ui-monospace,"JetBrains Mono",SFMono-Regular,Menlo,Consolas,monospace;--sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+background-image:radial-gradient(900px 520px at 12% -8%,rgba(99,102,241,.20),transparent 60%),radial-gradient(800px 480px at 92% 0%,rgba(139,92,246,.15),transparent 60%);background-repeat:no-repeat}
+a{color:var(--accent)}
+code{font-family:var(--mono);font-size:.88em;background:rgba(129,140,248,.12);color:#c7d2fe;padding:2px 6px;border-radius:6px;border:1px solid rgba(129,140,248,.16)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:2px solid #818cf8;outline-offset:2px;border-radius:6px}
+.topbar{position:sticky;top:0;z-index:40;background:rgba(8,9,18,.72);backdrop-filter:saturate(160%) blur(14px);-webkit-backdrop-filter:saturate(160%) blur(14px);border-bottom:1px solid var(--border)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;letter-spacing:-.01em;color:#fff;text-decoration:none}
+.logo-mark{background:var(--grad);width:28px;height:28px;border-radius:8px;display:grid;place-items:center;font-family:var(--mono);font-size:13px;font-weight:700;box-shadow:0 4px 16px rgba(99,102,241,.45),inset 0 1px 0 rgba(255,255,255,.3)}
+.links{display:flex;align-items:center;gap:4px}
+.links a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:500;padding:7px 11px;border-radius:8px;transition:color .15s,background .15s}
+.links a:hover{color:#fff;background:rgba(148,155,200,.1)}
+.links a.cta{color:#fff;background:var(--grad);margin-left:6px;font-weight:600;box-shadow:0 4px 16px rgba(99,102,241,.35)}
+.links a.cta:hover{filter:brightness(1.1)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 20px;border-radius:10px;font:600 14.5px/1.2 var(--sans);text-decoration:none;color:#fff;background:rgba(148,155,200,.08);border:1px solid var(--border2);cursor:pointer;transition:transform .15s,border-color .15s,background .15s,box-shadow .2s,filter .15s}
+.btn:hover{background:rgba(148,155,200,.15);border-color:rgba(165,180,252,.5);transform:translateY(-1px)}
+.btn.primary{background:var(--grad);border-color:rgba(255,255,255,.22);box-shadow:0 8px 28px rgba(99,102,241,.38),inset 0 1px 0 rgba(255,255,255,.25)}
+.btn.primary:hover{filter:brightness(1.1);box-shadow:0 10px 34px rgba(99,102,241,.55),inset 0 1px 0 rgba(255,255,255,.25)}
+.btn.sm{padding:8px 14px;font-size:13px;border-radius:8px}
+footer.site{border-top:1px solid var(--border);margin-top:80px;padding:48px 0 36px;color:var(--muted);font-size:13.5px}
+footer.site .fgrid{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap}
+footer.site .fcol{display:flex;flex-direction:column;gap:9px}
+footer.site .fcol b{color:var(--text2);font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:2px}
+footer.site a{color:var(--muted);text-decoration:none;transition:color .15s}
+footer.site a:hover{color:#fff}
+footer.site .fine{margin-top:36px;padding-top:20px;border-top:1px solid var(--border);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:12.5px}
+@media(max-width:720px){.links a.hide-m{display:none}.wrap{padding:0 18px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+.hero{padding:64px 0 28px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:600;color:#c7d2fe;border:1px solid rgba(129,140,248,.35);background:rgba(99,102,241,.12);border-radius:999px;padding:4px 13px;margin-bottom:18px}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:#818cf8;box-shadow:0 0 10px #818cf8}
+.header{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:20px}
+h1{margin:0 0 12px;font-size:clamp(32px,5vw,52px);line-height:1.07;letter-spacing:-.035em;font-weight:800;background:linear-gradient(180deg,#fff 30%,#a9aef0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{margin:0;color:var(--muted);max-width:620px;font-size:17px}
+.toolbar{position:sticky;top:62px;z-index:20;margin:30px 0 24px;padding:14px 0;background:linear-gradient(180deg,var(--bg) 70%,transparent);display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.searchbox{position:relative;flex:1 1 100%}
+.searchbox svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--muted)}
+.search{width:100%;padding:13px 16px 13px 42px;border-radius:12px;border:1px solid var(--border2);background:rgba(15,17,32,.9);color:#fff;font:400 15px var(--sans);transition:border-color .15s,box-shadow .15s}
+.search::placeholder{color:#6e7396}
+.search:focus{outline:none;border-color:#818cf8;box-shadow:0 0 0 4px rgba(99,102,241,.2)}
+.cat{padding:7px 14px;border-radius:999px;border:1px solid var(--border);background:transparent;color:var(--muted);font:600 13px var(--sans);cursor:pointer;transition:all .15s}
+.cat:hover{color:#fff;border-color:var(--border2)}
+.cat.active{background:rgba(99,102,241,.2);border-color:rgba(129,140,248,.7);color:#fff}
+.count{margin-left:auto;font:400 12.5px var(--mono);color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.card{position:relative;background:linear-gradient(180deg,rgba(21,23,41,.85),rgba(15,17,32,.85));border:1px solid var(--border);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:11px;transition:border-color .2s,transform .2s,box-shadow .2s;min-width:0}
+.card:hover{border-color:rgba(129,140,248,.5);transform:translateY(-2px);box-shadow:0 14px 40px rgba(0,0,0,.4),0 0 0 1px rgba(99,102,241,.15)}
+.card-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.cmd{font:700 13px var(--mono);color:#c7d2fe;background:rgba(99,102,241,.16);border:1px solid rgba(129,140,248,.25);padding:3px 10px;border-radius:7px}
+.tag{font-size:11.5px;color:var(--muted);border:1px solid var(--border);padding:2px 10px;border-radius:999px}
+.card h3{margin:0;font-size:16px;letter-spacing:-.01em}
+.body-pre{background:#090a15;border:1px solid var(--border);border-radius:10px;padding:12px;font:12px/1.6 var(--mono);color:#b4b8d8;white-space:pre-wrap;word-break:break-word;max-height:132px;overflow:auto}
+.vars{display:flex;flex-wrap:wrap;gap:6px}
+.vars span{font:11px var(--mono);color:#a5b4fc;background:rgba(99,102,241,.1);border-radius:5px;padding:1px 7px}
+.vars span::before{content:"{{"}.vars span::after{content:"}}"}
+.card-actions{display:flex;gap:8px;margin-top:auto;padding-top:2px}
+.card-actions button{flex:1;padding:9px 10px;border-radius:9px;border:1px solid var(--border2);background:rgba(148,155,200,.07);color:#fff;font:600 13px var(--sans);cursor:pointer;transition:all .15s}
+.card-actions button:hover{background:rgba(148,155,200,.16)}
+.card-actions button.copy{background:var(--grad);border-color:rgba(255,255,255,.2)}
+.card-actions button.copy:hover{filter:brightness(1.12);background:var(--grad)}
+.card-actions button.copy.done{background:rgba(74,222,128,.18);border-color:rgba(74,222,128,.5);color:var(--ok)}
+.empty{grid-column:1/-1;text-align:center;padding:60px 20px;color:var(--muted);border:1px dashed var(--border2);border-radius:16px}
+.modal-bg{position:fixed;inset:0;background:rgba(4,5,12,.75);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:20px;z-index:60}
+.modal-bg.open{display:flex}
+.modal{width:100%;max-width:660px;background:var(--surface);border:1px solid rgba(129,140,248,.4);border-radius:18px;padding:24px;max-height:90vh;overflow:auto;box-shadow:0 40px 100px rgba(0,0,0,.6),0 0 80px rgba(99,102,241,.15)}
+.field{margin-bottom:12px}
+.field label{display:block;font:12px var(--mono);color:#a5b4fc;margin-bottom:5px}
+.field input{width:100%;padding:10px 12px;border-radius:9px;border:1px solid var(--border2);background:#090a15;color:#fff;font:14px var(--sans);transition:border-color .15s,box-shadow .15s}
+.field input:focus{outline:none;border-color:#818cf8;box-shadow:0 0 0 3px rgba(99,102,241,.22)}
+.banner{margin:56px 0 0;background:radial-gradient(500px 200px at 90% 0%,rgba(139,92,246,.3),transparent),linear-gradient(135deg,rgba(99,102,241,.16),rgba(139,92,246,.08));border:1px solid rgba(129,140,248,.35);border-radius:20px;padding:28px 30px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:18px}
+.banner strong{font-size:18px;letter-spacing:-.01em}
+.banner .d{color:var(--text2);font-size:14.5px;margin-top:4px}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.count{margin-left:0;width:100%}}
   </style>
 </head>
 <body>
-  <div class="container">
-    <nav>
-      <a class="logo" href="index.html"><span class="logo-mark">&gt;_</span>PromptDock</a>
-      <div>
-        <a href="index.html">Home</a>
-        <a href="index.html#pricing">Pricing</a>
-        <a href="privacy.html">Privacy</a>
-        <a href="https://github.com/swarajt2/promptdock/releases/latest">Install Free</a>
-      </div>
+  <header class="topbar"><div class="wrap">
+    <a class="logo" href="index.html"><span class="logo-mark">&gt;_</span>PromptDock</a>
+    <nav class="links" aria-label="Primary">
+      <a href="index.html" class="hide-m">Home</a>
+      <a href="templates.html" class="hide-m" aria-current="page" style="color:#fff">Prompt Vault</a>
+      <a href="privacy.html" class="hide-m">Privacy</a>
+      <a href="terms.html" class="hide-m">Terms</a>
+      <a class="cta" href="https://github.com/swarajt2/promptdock/releases/latest">Install Free</a>
     </nav>
-
-    <div class="header">
-      <div>
-        <h1>24 Free /Slash AI Prompt Templates</h1>
-        <p class="sub">Battle-tested prompts with dynamic <code>{{variables}}</code> for ChatGPT, Claude, Gemini &amp; Perplexity. Fill variables live in your browser or export the full pack straight into PromptDock.</p>
+  </div></header>
+  <main class="wrap">
+    <section class="hero">
+      <div class="header">
+        <div>
+          <span class="eyebrow"><i></i>Free Prompt Vault</span>
+          <h1>24 Free /Slash AI Prompt Templates</h1>
+          <p class="sub">Battle-tested prompts with dynamic <code>{{variables}}</code> for ChatGPT, Claude, Gemini &amp; Perplexity. Fill variables live in your browser or export the full pack straight into PromptDock.</p>
+        </div>
+        <button id="export-pack" class="btn primary" type="button">Download PromptDock Pack (.json)</button>
       </div>
-      <button id="export-pack" class="btn primary" type="button">Download PromptDock Pack (.json)</button>
-    </div>
+    </section>
 
-    <div class="toolbar">
-      <input id="search" class="search" type="search" placeholder="Search prompts (e.g. /review, sql, cold email, refactor, rfc)..." />
+    <div class="toolbar" role="search">
+      <div class="searchbox">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="search" class="search" type="search" aria-label="Search prompts" placeholder="Search prompts (e.g. /review, sql, cold email, refactor, rfc)..." />
+      </div>
       <button class="cat active" data-cat="All">All (24)</button>
       <button class="cat" data-cat="Engineering">Engineering</button>
       <button class="cat" data-cat="Writing">Writing</button>
       <button class="cat" data-cat="Research">Research</button>
       <button class="cat" data-cat="Business">Business</button>
       <button class="cat" data-cat="Data">Data &amp; SQL</button>
+      <span id="count" class="count" aria-live="polite"></span>
     </div>
 
     <div id="grid" class="grid"></div>
 
     <div class="banner">
       <div>
-        <strong style="font-size:17px;">Trigger all 24 templates by typing <code>/</code> inside ChatGPT, Claude, Gemini &amp; Perplexity</strong>
-        <div style="color:var(--muted);font-size:14px;">Install PromptDock free (100% local-first) or unlock unlimited templates + JSON pack import with Pro Lifetime ($29).</div>
+        <strong>Trigger all 24 templates by typing <code>/</code> inside ChatGPT, Claude, Gemini &amp; Perplexity</strong>
+        <div class="d">Install PromptDock free (100% local-first) or unlock unlimited templates + JSON pack import with Pro Lifetime ($29).</div>
       </div>
       <a class="btn primary" href="index.html#pricing">Get PromptDock &rarr;</a>
     </div>
+  </main>
 
-    <footer>
-      <div>&copy; 2026 PromptDock · 100% Local-First AI Workspace</div>
-      <div><a href="index.html">Home</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></div>
-    </footer>
-  </div>
+  <footer class="site"><div class="wrap">
+    <div class="fgrid">
+      <div class="fcol"><a class="logo" href="index.html"><span class="logo-mark">&gt;_</span>PromptDock</a><span style="max-width:280px">100% local-first AI workspace for ChatGPT, Claude, Gemini &amp; Perplexity.</span></div>
+      <div class="fcol"><b>Product</b><a href="index.html#demo">Live Demo</a><a href="templates.html">Prompt Vault</a><a href="index.html#pricing">Pricing</a></div>
+      <div class="fcol"><b>Legal</b><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Refunds</a></div>
+      <div class="fcol"><b>Project</b><a href="https://github.com/swarajt2/promptdock">GitHub</a><a href="https://github.com/swarajt2/promptdock/releases/latest">Releases</a></div>
+    </div>
+    <div class="fine"><span>&copy; 2026 PromptDock</span><span>Not affiliated with OpenAI, Anthropic, Google, or Perplexity.</span></div>
+  </div></footer>
 
   <div id="modal-bg" class="modal-bg">
-    <div class="modal">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
-        <h3 id="modal-title" style="margin:0;">Fill Variables</h3>
-        <button id="modal-close" class="btn" type="button" style="padding:6px 12px;">Close</button>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px;">
+        <h3 id="modal-title" style="margin:0;font-size:18px;">Fill Variables</h3>
+        <button id="modal-close" class="btn sm" type="button">Close</button>
       </div>
       <div id="modal-fields"></div>
-      <div style="font-size:12px;font-weight:700;color:var(--ok);margin:12px 0 6px;">RENDERED PROMPT</div>
+      <div style="font-size:12px;font-weight:700;color:var(--ok);letter-spacing:.06em;margin:14px 0 6px;">RENDERED PROMPT</div>
       <div id="modal-out" class="body-pre" style="max-height:240px;"></div>
-      <div style="display:flex;justify-content:flex-end;gap:10px;margin-top:14px;">
+      <div style="display:flex;justify-content:flex-end;gap:10px;margin-top:16px;">
         <button id="modal-copy" class="btn primary" type="button">Copy Rendered Prompt</button>
       </div>
     </div>
@@ -157,6 +214,13 @@
         (activeCat === 'All' || t.cat === activeCat) &&
         (!q || t.title.toLowerCase().includes(q) || t.cmd.toLowerCase().includes(q) || t.body.toLowerCase().includes(q) || t.cat.toLowerCase().includes(q))
       );
+      document.getElementById('count').textContent = filtered.length + ' of ' + TEMPLATES.length + ' templates';
+      if (!filtered.length) {
+        const empty = document.createElement('div');
+        empty.className = 'empty';
+        empty.textContent = 'No templates match your search. Try "sql", "review" or clear the filter.';
+        grid.appendChild(empty);
+      }
       filtered.forEach(t => {
         const card = document.createElement('div');
         card.className = 'card';
@@ -167,16 +231,21 @@
           </div>
           <h3>${t.title}</h3>
           <div class="body-pre"></div>
+          <div class="vars"></div>
           <div class="card-actions">
             <button type="button" class="use">Fill {{Vars}}</button>
-            <button type="button" class="copy">Copy Raw</button>
+            <button type="button" class="copy">Copy</button>
           </div>`;
         card.querySelector('.body-pre').textContent = t.body;
+        const vbox = card.querySelector('.vars');
+        extractVars(t.body).forEach(v => { const s = document.createElement('span'); s.textContent = v; vbox.appendChild(s); });
         card.querySelector('.use').onclick = () => openModal(t);
         card.querySelector('.copy').onclick = async (e) => {
+          const b = e.currentTarget;
           try { await navigator.clipboard.writeText(t.body); } catch {}
-          e.target.textContent = 'Copied!';
-          setTimeout(() => { e.target.textContent = 'Copy Raw'; }, 1300);
+          b.textContent = 'Copied!';
+          b.classList.add('done');
+          setTimeout(() => { b.textContent = 'Copy'; b.classList.remove('done'); }, 1300);
         };
         grid.appendChild(card);
       });
@@ -200,9 +269,11 @@
       });
       update();
       document.getElementById('modal-bg').classList.add('open');
+      const fi = document.querySelector('#modal-fields input'); if (fi) fi.focus();
     }
 
     document.getElementById('modal-close').onclick = () => document.getElementById('modal-bg').classList.remove('open');
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') document.getElementById('modal-bg').classList.remove('open'); });
     document.getElementById('modal-bg').onclick = (e) => { if (e.target.id === 'modal-bg') e.target.classList.remove('open'); };
     document.getElementById('modal-copy').onclick = async () => {
       try { await navigator.clipboard.writeText(document.getElementById('modal-out').textContent); } catch {}
@@ -249,6 +320,6 @@
     };
 
     renderGrid();
-  </script>
+    </script>
 </body>
 </html>
