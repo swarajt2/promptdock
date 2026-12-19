@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "PromptDock — AI Folders & /Slash Prompts",
   "short_name": "PromptDock",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Organize ChatGPT, Claude, Gemini & Perplexity chats into folders, use /slash prompt templates & export Markdown locally.",
   "permissions": ["storage"],
   "host_permissions": ["https://live.dodopayments.com/*"],
