@@ -19,7 +19,7 @@
 
   const DODO_PRODUCT_ID = "pdt_0Nu5OnmykmH63ovHaBwUj";
   const DODO_API_BASE = "https://live.dodopayments.com";
-  const PRO_CHECKOUT_URL = `https://checkout.dodopayments.com/buy/${DODO_PRODUCT_ID}?quantity=1`;
+  const PRO_CHECKOUT_URL = "https://swarajt2.github.io/promptdock/#pricing";
 
   const DEFAULT_DATA = {
     folders: [
